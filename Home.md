@@ -353,7 +353,7 @@ The following are the lists of merged/open pull requests I have created(listed i
 
 [#16509](https://github.com/sympy/sympy/pull/16509) Perfromance : Made changes to improve computation time when the number of arguments in Min/Max is large.(Open)
 
-**### References**
+**References**
 * https://github.com/sympy/sympy/issues
 
 * https://stackoverflow.com/questions/5232052/what-are-the-different-code-benchmarking-techniques
